@@ -1,0 +1,13 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+**/checkpoints/
+*.joblib
+*.npz
+data/forecasting/prepared/Historical_Input_Windows_2019_2024.csv
+data/forecasting/prepared/Scaled_Historical_Input_Windows_2019_2024.csv
+data/forecasting/prepared/lightgbm/LightGBM_*_Dataset.csv
+results/naive_baselines/Naive_Baseline_Forecasts.csv

@@ -1,0 +1,8 @@
+model,dataset_split,observations,mae_mw,rmse_mw,source_file
+Chronos-3 historical covariates,test_2024,8784,179.5383506147541,271.4708125974399,historical_covariates_metrics_by_split.csv
+Chronos-3 demand-only,test_2024,8784,179.61910383652094,270.68773529864535,demand_only_metrics_by_split.csv
+Chronos-3 + Retrieval (90:10),test_2024,8784,180.63003557946269,267.2950226626608,test_overall_metrics.csv
+KNN k=5,test_2024,8784,219.7533796246604,320.37072886541364,KNN_Test_Overall_Metrics.csv
+Daily seasonal naive,test_2024,8784,230.03066029143895,334.94105485838077,Naive_Baseline_Overall_Metrics.csv
+LightGBM,test_2024,8784,245.67957494233698,370.53757999533553,LightGBM_Evaluation_Metrics.csv
+Retrieval analogue,test_2024,8784,362.86543488160294,505.39575487683874,Retrieval_Test_Metrics.csv
